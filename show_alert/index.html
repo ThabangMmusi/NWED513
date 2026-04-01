@@ -1,0 +1,22 @@
+<html>
+
+<body>
+    <h1>Thabang</h1>
+    <input type="text" id="tee">
+    <button id="ak" onclick="greet()">Press ME</button>
+    <button onclick="addText()">Add</button>
+
+</body>
+<script>
+    function addText() {
+        document.getElementById("tee").value = "Thabang is the best programmer in the world";
+    }
+    function greet() {
+        let n = document.getElementById("tee").value;
+
+        
+        alert("Hello, " + n);
+    }
+</script>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="title">Welcome 👋</h1>
+
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="saveName()">Save Name</button>
+
+        <p id="output"></p>
+
+        <button onclick="changeColor()">Change Background</button>
+    </div>
+
+    <!-- Popup Modal -->
+    <div id="popup" class="modal">
+        <div class="modal-content">
+            <p id="popupText"></p>
+            <button onclick="closePopup()">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
